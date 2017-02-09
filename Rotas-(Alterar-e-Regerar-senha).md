@@ -1,5 +1,6 @@
 # Email para recuperar senha
- - POST /mail-pass-recovery/:email
+ - POST /mail-pass-recovery/
+  - Parâmetro **email** no body **x-www-form-urlencoded**.
   - Essa rota tem como função enviar um e-mail para o usuário com a nova senha. OBS: A senha será regerada.
 
 ```
@@ -13,6 +14,7 @@
 
 # Email para alterar senha
  - POST /mail-pass-change/:email
+  - Parâmetro **email** no body **x-www-form-urlencoded**.
   - Essa rota tem como função enviar um e-mail para o usuário com um link para ele alterar a senha. Assim que ele gerar esse link de alteração, o server gera para a conta dele um **token** de alteração de senha, quando ele acessar o link e alterar sua senha, o servidor remove esse token. Ou seja ele só vai conseguir alterar a senha se ele executar a rota POST /mail-pass-change/:email.
 
 ```
