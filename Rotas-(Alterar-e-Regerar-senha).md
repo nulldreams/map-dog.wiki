@@ -27,7 +27,7 @@
 # Alterar senha
  - POST /pass-change/:token
   - Com o **token** do usuário que vai alterar a senha, fazemos um post com os parâmetros:
-   - nova_senha
+   - senha_nova
    - senha_atual
     - Ambas dentro do Body **x-www-form-urlencoded**.
 
